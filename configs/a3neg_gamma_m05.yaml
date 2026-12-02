@@ -1,0 +1,4 @@
+# negative control: gamma = -0.5 (stronger constraint on head classes)
+inherit: a3_rarity.yaml
+loss:
+  focus: {gamma: -0.5}

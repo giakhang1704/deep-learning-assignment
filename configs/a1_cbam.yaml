@@ -1,0 +1,4 @@
+# CBAM (Woo et al., ECCV 2018) + GAP on the LAP features, balanced softmax, no mask supervision
+inherit: base.yaml
+model: {type: cbam, cbam_reduction: 16}
+loss: {cls: bs}

@@ -1,0 +1,2 @@
+images,with_lesion_id,missing_lesion_id,unique_lesions,images_per_lesion_mean,images_per_lesion_max,lesions_with_>1_image,groups_after_dedup
+25331,23247,2084,11847,1.962,31,5059,13916

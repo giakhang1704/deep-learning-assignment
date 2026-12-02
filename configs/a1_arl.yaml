@@ -1,0 +1,4 @@
+# ARL (Zhang et al., IEEE TMI 2019) in every ConvNeXt block, balanced softmax, no mask supervision
+inherit: base.yaml
+model: {type: arl, arl_alpha: 0.001, arl_learnable_alpha: true, arl_stages: [0, 1, 2, 3]}
+loss: {cls: bs}

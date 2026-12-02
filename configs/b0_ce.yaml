@@ -1,0 +1,2 @@
+# ConvNeXt-T + GAP + cross-entropy
+inherit: base.yaml

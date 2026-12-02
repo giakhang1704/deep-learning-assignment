@@ -1,0 +1,9 @@
+label_name,count,fraction,group,imbalance_vs_max
+MEL,4522,0.1785,head,2.85
+NV,12875,0.5083,head,1.0
+BCC,3323,0.1312,medium,3.87
+AK,867,0.0342,tail,14.85
+BKL,2624,0.1036,medium,4.91
+DF,239,0.0094,tail,53.87
+VASC,253,0.01,tail,50.89
+SCC,628,0.0248,tail,20.5

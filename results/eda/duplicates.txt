@@ -1,0 +1,7 @@
+pairs <= max_dist: 7378
+duplicates: 420
+duplicates with DIFFERENT labels (label noise?): 3
+           image_a       image_b  hamming  is_duplicate    cosine
+74    ISIC_0069013  ISIC_0071017        0          True  1.000000
+75    ISIC_0067502  ISIC_0067980        0          True  1.000000
+1060  ISIC_0062878  ISIC_0064631        4          True  0.954499

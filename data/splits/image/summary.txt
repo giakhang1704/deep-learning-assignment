@@ -1,0 +1,14 @@
+split by image, seed=42, 20 folds (3 test/3 val/14 train); duplicate pairs merged: True
+
+split       test  train   val  total
+label_name                          
+MEL          678   3166   678   4522
+NV          1932   9011  1932  12875
+BCC          498   2327   498   3323
+AK           129    607   131    867
+BKL          394   1837   393   2624
+DF            35    168    36    239
+VASC          39    177    37    253
+SCC           96    436    96    628
+
+fractions: {'train': 0.6999, 'val': 0.1501, 'test': 0.1501}

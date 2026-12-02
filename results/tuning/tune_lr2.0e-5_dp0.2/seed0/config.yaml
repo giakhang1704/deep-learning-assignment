@@ -1,0 +1,57 @@
+data:
+  split_dir: data/splits/lesion
+  img_dir: data/isic2019_256
+  mask_dir: data/masks_isic2019
+  img_size: 224
+  crop_scale:
+  - 0.6
+  - 1.0
+  jitter: 0.1
+  num_workers: 4
+  limit: null
+model:
+  type: gap
+  backbone: convnext_tiny.fb_in1k
+  pretrained: true
+  lap_hidden: 128
+  lap_stage3: true
+  ecl_feat_dim: 128
+  drop: 0.0
+  drop_path: 0.2
+loss:
+  cls: bs
+  cb_beta: 0.9999
+  focal_gamma: 2.0
+  ldam_max_m: 0.5
+  ldam_s: 30.0
+  drw_frac: 0.8
+  focus:
+    lambda: 0.0
+    gamma: 0.0
+    dilate_cells: 1.0
+    resize: nearest
+  consistency:
+    lambda: 0.0
+    p: 0.5
+  ecl:
+    alpha: 2.0
+    beta: 1.0
+    e1_frac: 0.2
+    e2_frac: 0.5
+    temperature: 0.1
+    proxy_lr: 0.002
+optim:
+  lr_backbone: 2.0e-05
+  lr_head: 0.001
+  weight_decay: 0.05
+  warmup_epochs: 2
+train:
+  epochs: 25
+  batch_size: 32
+  eval_batch_size: 64
+  patience: 5
+  amp: true
+  select_metric: macro_f1
+  grad_clip: null
+  keep_last: false
+  seed: 0

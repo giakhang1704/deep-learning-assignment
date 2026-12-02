@@ -1,0 +1,14 @@
+long-tailed train, ratio=100.0, seed=42, val/test from data/splits/lesion
+
+split       test  train   val  total
+label_name                          
+MEL          656   3187   679   4522
+NV          1987   8949  1939  12875
+BCC          440   2318   565   3323
+AK           161    587   119    867
+BKL          374   1243   387   2004
+DF            44     89    44    177
+VASC          42    170    41    253
+SCC           76    334    97    507
+
+fractions: {'train': 0.6881, 'val': 0.1578, 'test': 0.1541}

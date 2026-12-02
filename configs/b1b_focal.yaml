@@ -1,0 +1,3 @@
+# focal loss (Lin et al., 2017), gamma = 2
+inherit: base.yaml
+loss: {cls: focal}

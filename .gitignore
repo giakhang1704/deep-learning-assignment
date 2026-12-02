@@ -1,0 +1,19 @@
+# data and outputs
+data/*
+!data/README_data.md
+!data/splits/
+data/splits/**/*.csv
+!data/splits/lesion/*.csv
+!data/splits/lesion/SHA256SUMS
+!data/splits/lesion/summary.txt
+runs/
+fake_data/
+results/eda/*.jpg
+*.pt
+*.pth
+*.npz
+smoke_log.txt
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,4 @@
+# LAP instead of GAP, balanced softmax, no extra loss
+inherit: base.yaml
+model: {type: lap}
+loss: {cls: bs}

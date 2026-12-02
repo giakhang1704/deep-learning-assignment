@@ -1,0 +1,7 @@
+# LAP + balanced softmax + focus loss with gamma = 0 (uniform weights)
+# lambda_1: best value for gamma = 0 from the val sweep
+inherit: base.yaml
+model: {type: lap}
+loss:
+  cls: bs
+  focus: {lambda: 1.0, gamma: 0.0}

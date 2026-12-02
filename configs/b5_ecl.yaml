@@ -1,0 +1,4 @@
+# ECL (Zhang et al., MICCAI 2023) on ConvNeXt-T with the shared protocol; see third_party/ECL/PATCHES.md
+inherit: base.yaml
+model: {type: ecl}
+loss: {cls: ce}

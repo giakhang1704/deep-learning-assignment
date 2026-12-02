@@ -1,0 +1,14 @@
+split by lesion, seed=42, 20 folds (3 test/3 val/14 train); duplicate pairs merged: True
+
+split       test  train   val  total
+label_name                          
+MEL          656   3187   679   4522
+NV          1987   8949  1939  12875
+BCC          440   2318   565   3323
+AK           161    587   119    867
+BKL          374   1863   387   2624
+DF            44    151    44    239
+VASC          42    170    41    253
+SCC           76    455    97    628
+
+fractions: {'train': 0.698, 'val': 0.1528, 'test': 0.1492}

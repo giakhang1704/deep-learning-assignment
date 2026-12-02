@@ -1,0 +1,10 @@
+# CPU smoke test on synthetic data (tools/make_fake_data.py)
+inherit: base.yaml
+data:
+  split_dir: fake_data/splits/lesion
+  img_dir: fake_data/isic2019_256
+  mask_dir: fake_data/masks_isic2019
+  num_workers: 0
+model: {backbone: convnext_atto, pretrained: false}
+train: {epochs: 2, batch_size: 8, eval_batch_size: 16, patience: 5, amp: false}
+optim: {warmup_epochs: 1}

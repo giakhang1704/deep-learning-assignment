@@ -1,0 +1,5 @@
+# ablation of A4: the artifact view x' enters the classification loss, but the JS consistency term is off
+# (lambda_2 = 0). Separates the effect of the extra augmented view from that of the consistency loss.
+inherit: a4_cons.yaml
+loss:
+  consistency: {lambda: 0.0, view: true}

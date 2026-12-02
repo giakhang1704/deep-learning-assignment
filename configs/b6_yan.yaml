@@ -1,0 +1,7 @@
+# Yan et al. (IPMI 2019) in our pipeline: attention pooling + mask-supervised attention
+# (gamma = 0) + cross-entropy; lambda_1 as in a2_focus_g0
+inherit: base.yaml
+model: {type: lap}
+loss:
+  cls: ce
+  focus: {lambda: 2.0, gamma: 0.0}

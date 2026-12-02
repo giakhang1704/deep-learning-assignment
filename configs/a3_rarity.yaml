@@ -1,0 +1,7 @@
+# LAP + balanced softmax + rarity-weighted focus loss
+# gamma, lambda_1: best values from the val sweep
+inherit: base.yaml
+model: {type: lap}
+loss:
+  cls: bs
+  focus: {lambda: 0.5, gamma: 1.0}

@@ -1,0 +1,3 @@
+# full method with attention on stage 4 only (7x7)
+inherit: a5_full.yaml
+model: {lap_stage3: false}

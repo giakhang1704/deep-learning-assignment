@@ -1,0 +1,5 @@
+# negative control: gamma = -0.5 (stronger constraint on head classes)
+# lambda_1: best value for gamma = -0.5 from the val sweep
+inherit: a3_rarity.yaml
+loss:
+  focus: {lambda: 1.0, gamma: -0.5}

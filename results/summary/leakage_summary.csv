@@ -1,0 +1,7 @@
+method,split,test_macro_f1,derm7pt_macro_f1,test_seen_lesion,test_unseen_lesion,share_seen
+a5_full,lesion,0.5801,0.5168,,,
+a5_full,image,0.8007,0.5791,0.863,0.6316,0.562
+b0_ce,lesion,0.6034,0.6058,,,
+b0_ce,image,0.8164,0.563,0.8766,0.6377,0.562
+b3_bs,lesion,0.5956,0.5898,,,
+b3_bs,image,0.8017,0.5965,0.8592,0.6457,0.562

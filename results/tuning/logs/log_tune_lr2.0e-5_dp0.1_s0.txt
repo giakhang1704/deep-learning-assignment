@@ -1,0 +1,18 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[tune_lr2.0e-5_dp0.1 seed0] train/val/test = 17680/3871/3780; counts=[3187, 8949, 2318, 587, 1863, 151, 170, 455]; device=cuda
+epoch=0 lr_backbone=0.0000 time_s=368.3000 train_loss=1.1748 train_cls=1.1748 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.3953 val_balanced_acc=0.4884 val_recall_tail=0.4667 val_recall_head=0.6494 val_accuracy=0.5983
+epoch=1 lr_backbone=0.0000 time_s=121.2000 train_loss=0.8025 train_cls=0.8025 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.4441 val_balanced_acc=0.5558 val_recall_tail=0.5290 val_recall_head=0.6192 val_accuracy=0.6166
+epoch=2 lr_backbone=0.0000 time_s=122.7000 train_loss=0.6748 train_cls=0.6748 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.4980 val_balanced_acc=0.5924 val_recall_tail=0.5683 val_recall_head=0.6601 val_accuracy=0.6319
+epoch=3 lr_backbone=0.0000 time_s=122.0000 train_loss=0.5890 train_cls=0.5890 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.4918 val_balanced_acc=0.6083 val_recall_tail=0.6018 val_recall_head=0.6818 val_accuracy=0.6407
+epoch=4 lr_backbone=0.0000 time_s=122.3000 train_loss=0.5357 train_cls=0.5357 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5406 val_balanced_acc=0.6151 val_recall_tail=0.5756 val_recall_head=0.6988 val_accuracy=0.6825
+epoch=5 lr_backbone=0.0000 time_s=122.2000 train_loss=0.4759 train_cls=0.4759 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5266 val_balanced_acc=0.6229 val_recall_tail=0.5906 val_recall_head=0.6619 val_accuracy=0.6660
+epoch=6 lr_backbone=0.0000 time_s=122.1000 train_loss=0.4386 train_cls=0.4386 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5490 val_balanced_acc=0.6129 val_recall_tail=0.5436 val_recall_head=0.6638 val_accuracy=0.6983
+epoch=7 lr_backbone=0.0000 time_s=121.7000 train_loss=0.3942 train_cls=0.3942 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5347 val_balanced_acc=0.6138 val_recall_tail=0.5676 val_recall_head=0.6714 val_accuracy=0.6900
+epoch=8 lr_backbone=0.0000 time_s=121.9000 train_loss=0.3621 train_cls=0.3621 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5702 val_balanced_acc=0.6244 val_recall_tail=0.5560 val_recall_head=0.7329 val_accuracy=0.7161
+epoch=9 lr_backbone=0.0000 time_s=122.1000 train_loss=0.3308 train_cls=0.3308 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5634 val_balanced_acc=0.6292 val_recall_tail=0.5868 val_recall_head=0.7091 val_accuracy=0.6978
+epoch=10 lr_backbone=0.0000 time_s=121.7000 train_loss=0.3021 train_cls=0.3021 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5596 val_balanced_acc=0.6143 val_recall_tail=0.5426 val_recall_head=0.7095 val_accuracy=0.7032
+epoch=11 lr_backbone=0.0000 time_s=122.0000 train_loss=0.2831 train_cls=0.2831 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5631 val_balanced_acc=0.6148 val_recall_tail=0.5318 val_recall_head=0.7004 val_accuracy=0.6985
+epoch=12 lr_backbone=0.0000 time_s=122.0000 train_loss=0.2573 train_cls=0.2573 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5575 val_balanced_acc=0.6034 val_recall_tail=0.5255 val_recall_head=0.7107 val_accuracy=0.7037
+epoch=13 lr_backbone=0.0000 time_s=121.6000 train_loss=0.2415 train_cls=0.2415 train_focus=0.0000 train_cons=0.0000 val_macro_f1=0.5578 val_balanced_acc=0.6099 val_recall_tail=0.5373 val_recall_head=0.7185 val_accuracy=0.7156
+early stopping at epoch 13 (best epoch 8, val macro_f1=0.5702)
+done -> /kaggle/working/runs/tune_lr2.0e-5_dp0.1/seed0

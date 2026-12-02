@@ -1,0 +1,6 @@
+# LAP + balanced softmax + artifact consistency (no focus loss)
+inherit: base.yaml
+model: {type: lap}
+loss:
+  cls: bs
+  consistency: {lambda: 1.0}
